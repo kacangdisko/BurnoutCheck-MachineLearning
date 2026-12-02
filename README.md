@@ -2,7 +2,7 @@
 
 A React + FastAPI app that predicts burnout risk from daily work and lifestyle patterns using classical machine learning.
 
-**Live demo:** [https://burnout-prediction.vercel.app/](https://burnout-prediction.vercel.app/)
+**Live demo:** [https://burnoutcheck-app.vercel.app/](https://burnoutcheck-app.vercel.app/)
 
 > ⚠️ BurnoutCheck is an educational ML project. It is not a medical or psychological diagnosis tool.
 
@@ -280,7 +280,7 @@ Returns predictions from every loaded model plus the ensemble.
 
 ### Frontend — Vercel
 
-`frontend/` is deployed at [burnout-prediction.vercel.app](https://burnout-prediction.vercel.app/).
+`frontend/` is deployed at [burnoutcheck-app.vercel.app](https://burnoutcheck-app.vercel.app/).
 
 Set the backend URL via Vercel environment variable:
 
@@ -299,7 +299,7 @@ The frontend reads it from `import.meta.env.VITE_API_BASE_URL`. If unset, it fal
 3. Set `ALLOWED_ORIGINS` Space secret to your Vercel domain, e.g.:
 
 ```text
-https://burnout-prediction.vercel.app,http://localhost:5173
+https://burnoutcheck-app.vercel.app,http://localhost:5173
 ```
 
 ### Alternative — Render
